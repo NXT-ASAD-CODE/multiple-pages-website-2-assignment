@@ -16,6 +16,7 @@
     </ul>
     <h1>HAVE A QUESTION ?<br> WRITE TO US</h1>
     <table>
+        <form action="">
         <tr>
             <td>
                 <h4>USER-NAME</h4><input type="text" placeholder="Enter Your User Name">
@@ -23,7 +24,7 @@
         </tr>
         <tr>
             <td>
-                <h4>EMAIL</h4><input type="text" placeholder="Enter Your Email">
+                <h4>EMAIL</h4><input type="email" placeholder="Enter Your Email">
             </td>
         </tr>
         <tr>
@@ -37,12 +38,16 @@
             </th>
         </tr>
         <tr>
-            <td><input type="radio">YES</td>
-            <td><input type="radio">NO</td>
+            <td><input type="radio" name="like-or-not" id="yes" value="YES"><label for="yes">YES</label></td>
+            <td><input type="radio" name="like-or-not" id="no" value="NO"><label for="no">NO</label></td>
+            <tr>
+            <td><input type="date"></td>
+            </tr>
         </tr>
         <tr>
             <td><input type="submit"></td>
         </tr>
+        </form>
     </table>
     <h1>CONTACT US AT</h1>
     <address><h3>111 222 333 00</h3></address>
